@@ -8,7 +8,6 @@
 ![React](https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Grade](https://img.shields.io/badge/Graduation_Project-Grade_A+-2EA44F?style=flat)
 
 </div>
 
@@ -32,7 +31,7 @@ Uni Insight is the graduation project of a student team at the Faculty of Comput
 
 ### 🛠️ Admin Dashboard
 
-- **Content management** for news, sector news, newcomer news, events, and the gallery
+- **Content management** for news, events, and the media gallery
 - **University data management** for faculties, departments, staff, and leadership
 - **Admin accounts with permissions** to control who can manage each section
 - **Secure authentication** with JWT, hashed passwords, token blacklisting on logout, and password reset by email
@@ -46,49 +45,6 @@ Uni Insight is the graduation project of a student team at the Faculty of Comput
 | Frontend | React 18, React Router, PrimeReact, Material UI, Bootstrap |
 | Security | JWT, bcrypt |
 | Integrations | Nodemailer |
-
-## 📁 Project Structure
-
-```
-├── website
-│   ├── LastBackEnd   # NestJS API for the public website
-│   └── WebSite       # React public website
-└── dashboard
-    ├── LastBackEnd   # NestJS API for the admin dashboard
-    └── FrontEndus    # React admin dashboard
-```
-
-## ✅ Prerequisites
-
-- Node.js 18+ and npm
-- MySQL 8
-
-## ⚡ Getting Started
-
-1. **Clone the repository**
-
-```bash
-git clone https://github.com/ayaHathout/Uni-Insight-University-Portal.git
-cd Uni-Insight-University-Portal
-```
-
-2. **Set up the database** — create a MySQL database named `final_graduation_project_db` and update the connection settings in each backend's `src/app.module.ts`.
-
-3. **Run a backend** (repeat for `website/LastBackEnd` and `dashboard/LastBackEnd`)
-
-```bash
-cd dashboard/LastBackEnd
-npm install
-npm run start:dev
-```
-
-4. **Run a frontend** (repeat for `website/WebSite` and `dashboard/FrontEndus`)
-
-```bash
-cd dashboard/FrontEndus
-npm install
-npm start
-```
 
 ## 👥 Contributors
 
